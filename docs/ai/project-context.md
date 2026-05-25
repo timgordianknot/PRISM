@@ -10,6 +10,7 @@ PRISM is a lightweight FinCRM prototype with:
 - an optional FastAPI backend for shared JSON persistence
 - CSV import/export and validation
 - a quarantine flow for invalid imported rows
+- a `programs/` area for PRISM Core curriculum/framework scaffolds that should remain separate from AYA implementation unless explicitly curated
 
 The application currently focuses on four data sections:
 
@@ -24,6 +25,7 @@ The application currently focuses on four data sections:
 - `api/main.py`: FastAPI backend for data and quarantine persistence.
 - `tests/`: pytest coverage for API behavior, dashboard CSV handling, and local data behavior.
 - `data/`: runtime JSON storage when the app or API creates local data files. Treat runtime data as environment-specific.
+- `programs/`: PRISM-owned curriculum/framework source scaffolds and import manifests. Treat private PRISM program content as owner-only by default.
 - `Makefile`: standard local commands.
 - `.cursor/environment.json`: Cursor Cloud startup hook that runs `make install` so remote agents bootstrap dependencies automatically.
 - `.github/workflows/ci.yml`: GitHub Actions workflow that runs pytest on pushes and pull requests.
@@ -122,3 +124,4 @@ After substantial work:
 - Deployment environments and hosting provider are not documented.
 - Rollback and recovery procedures are not documented.
 - Secrets management for deployed environments is not documented.
+- PRISM Core program expansion and evidence review runbooks are not documented yet.
