@@ -15,6 +15,7 @@ PRISM currently has:
 - Quarantine flow for invalid rows.
 - Pytest suite covering API behavior, dashboard CSV handling, and local data behavior.
 - GitHub Actions workflow that runs tests on pushes and pull requests.
+- A private-first PRISM Core program scaffold for `PRISM_DTJL` under `programs/design-thinking-for-a-joyful-life/`.
 
 ## Current operating focus
 
@@ -22,6 +23,7 @@ PRISM currently has:
 - Preserve durable context for agents and subagents in Markdown.
 - Avoid adding process that is heavier than the current prototype needs.
 - Add deployment, release, and infrastructure docs when those flows become concrete.
+- Keep PRISM Core framework material private-first and separate from AYA implementation unless explicitly curated.
 
 ## Recommended agent loop
 
@@ -50,4 +52,5 @@ For operational changes, include the DevOps Agent. For releases, include the Rel
 - Add a decision record for branch strategy once dev/prod flow is finalized.
 - Add CI/CD expansion notes if linting, formatting, type checks, security scans, or deploy jobs are introduced.
 - Keep handoffs current after substantial agent work.
+- Add an evidence review workflow before promoting PRISM_DTJL content into student-facing or demo-expanded artifacts.
 
